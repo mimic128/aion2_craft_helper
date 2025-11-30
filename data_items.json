@@ -1,0 +1,476 @@
+{
+  "items": {
+    "생명의 비약": {
+      "category": "연금",
+      "output_qty": 1,
+      "ingredients": [
+        { "name": "신선한 안젤리카", "qty": 1 },
+        { "name": "유리병", "qty": 1 }
+      ]
+    },
+    "정령석 가루": {
+      "category": "연금",
+      "output_qty": 3,
+      "ingredients": [
+        { "name": "정령석", "qty": 1 }
+      ]
+    },
+    "바람의 비약": {
+      "category": "연금",
+      "output_qty": 1,
+      "ingredients": [
+        { "name": "안젤리카", "qty": 1 },
+        { "name": "타라곤", "qty": 1 },
+        { "name": "유리병", "qty": 1 }
+      ]
+    },
+    "다이아몬드 가루": {
+      "category": "연금",
+      "output_qty": 3,
+      "ingredients": [
+        { "name": "다이아몬드 원석", "qty": 1 }
+      ]
+    },
+    "루비 가루": {
+      "category": "연금",
+      "output_qty": 3,
+      "ingredients": [
+        { "name": "루비 원석", "qty": 1 }
+      ]
+    },
+    "마력의 결정": {
+      "category": "연금",
+      "output_qty": 10,
+      "ingredients": [
+        { "name": "정령석", "qty": 20 },
+        { "name": "촉매제", "qty": 10 }
+      ]
+    },
+    "이그드라실 종이": {
+      "category": "연금",
+      "output_qty": 3,
+      "ingredients": [
+        { "name": "이그드라실 나무", "qty": 1 }
+      ]
+    },
+    "사파이어 가루": {
+      "category": "연금",
+      "output_qty": 3,
+      "ingredients": [
+        { "name": "사파이어 원석", "qty": 1 }
+      ]
+    },
+    "중급 마석": {
+      "category": "연금",
+      "output_qty": 1,
+      "ingredients": [
+        { "name": "하급 마석(각인)", "qty": 5 },
+        { "name": "정령석 가루", "qty": 3 },
+        { "name": "고급 잉크", "qty": 2 }
+      ]
+    },
+    "중급 영석": {
+      "category": "연금",
+      "output_qty": 1,
+      "ingredients": [
+        { "name": "하급 영석(각인)", "qty": 5 },
+        { "name": "정령석 가루", "qty": 3 },
+        { "name": "고급 잉크", "qty": 2 }
+      ]
+    },
+    "치명타 향상 주문서": {
+      "category": "연금",
+      "output_qty": 1,
+      "ingredients": [
+        { "name": "루비 가루", "qty": 3 },
+        { "name": "정령석 가루", "qty": 2 },
+        { "name": "이그드라실 종이", "qty": 1 },
+        { "name": "고급 잉크", "qty": 1 }
+      ]
+    },
+    "정신의 물약": {
+      "category": "연금",
+      "output_qty": 1,
+      "ingredients": [
+        { "name": "타라곤", "qty": 1 },
+        { "name": "정령석 가루", "qty": 1 },
+        { "name": "고급 유리병", "qty": 1 }
+      ]
+    },
+    "강화된 두꺼운 용족의 비늘": {
+      "category": "연금",
+      "output_qty": 1,
+      "ingredients": [
+        { "name": "두꺼운 용족의 비늘", "qty": 2 },
+        { "name": "하급 용비늘 강화제", "qty": 1 }
+      ]
+    },
+    "상급 생명의 물약": {
+      "category": "연금",
+      "output_qty": 1,
+      "ingredients": [
+        { "name": "생명의 물약(각인)", "qty": 1 },
+        { "name": "안젤리카", "qty": 1 },
+        { "name": "고급 유리병", "qty": 1 }
+      ]
+    },
+    "상급 생명의 비약": {
+      "category": "연금",
+      "output_qty": 1,
+      "ingredients": [
+        { "name": "생명의 물약(각인)", "qty": 3 },
+        { "name": "신선한 안젤리카", "qty": 1 },
+        { "name": "고급 유리병", "qty": 1 }
+      ]
+    },
+    "상급 바람의 비약": {
+      "category": "연금",
+      "output_qty": 1,
+      "ingredients": [
+        { "name": "바람의 비약", "qty": 2 },
+        { "name": "신선한 안젤리카", "qty": 1 },
+        { "name": "신선한 타라곤", "qty": 1 },
+        { "name": "고급 유리병", "qty": 1 }
+      ]
+    },
+    "상급 치유 물약": {
+      "category": "연금",
+      "output_qty": 1,
+      "ingredients": [
+        { "name": "치유 물약(각인)", "qty": 1 },
+        { "name": "신선한 타라곤", "qty": 1 },
+        { "name": "고급 유리병", "qty": 1 }
+      ]
+    },
+    "강화된 단단한 용족의 비늘": {
+      "category": "연금",
+      "output_qty": 1,
+      "ingredients": [
+        { "name": "단단한 용족의 비늘", "qty": 2 },
+        { "name": "중급 용비늘 강화제", "qty": 1 }
+      ]
+    },
+    "상급 질주의 주문서": {
+      "category": "연금",
+      "output_qty": 1,
+      "ingredients": [
+        { "name": "질주의 주문서(각인)", "qty": 1 },
+        { "name": "루비 가루", "qty": 3 },
+        { "name": "이그드라실 종이", "qty": 1 },
+        { "name": "고급 잉크", "qty": 1 }
+      ]
+    },
+    "상급 용기의 주문서": {
+      "category": "연금",
+      "output_qty": 1,
+      "ingredients": [
+        { "name": "용기의 주문서(각인)", "qty": 1 },
+        { "name": "사파이어 가루", "qty": 3 },
+        { "name": "이그드라실 종이", "qty": 1 },
+        { "name": "고급 잉크", "qty": 1 }
+      ]
+    },
+    "상급 가호의 주문서": {
+      "category": "연금",
+      "output_qty": 1,
+      "ingredients": [
+        { "name": "가호의 주문서(각인)", "qty": 1 },
+        { "name": "다이아몬드 가루", "qty": 3 },
+        { "name": "이그드라실 종이", "qty": 1 },
+        { "name": "고급 잉크", "qty": 1 }
+      ]
+    },
+    "강화된 견고한 용족의 비늘": {
+      "category": "연금",
+      "output_qty": 1,
+      "ingredients": [
+        { "name": "견고한 용족의 비늘", "qty": 2 },
+        { "name": "상급 용비늘 강화제", "qty": 1 }
+      ]
+    },
+    "상급 충격 완화 주문서": {
+      "category": "연금",
+      "output_qty": 1,
+      "ingredients": [
+        { "name": "충격 완화 주문서(각인)", "qty": 1 },
+        { "name": "루비 가루", "qty": 1 },
+        { "name": "사파이어 가루", "qty": 1 },
+        { "name": "다이아몬드 가루", "qty": 1 },
+        { "name": "이그드라실 종이", "qty": 1 },
+        { "name": "고급 잉크", "qty": 1 }
+      ]
+    },
+    "중급 심연의 마석": {
+      "category": "연금",
+      "output_qty": 1,
+      "ingredients": [
+        { "name": "하급 심연의 마석(각인)", "qty": 5 },
+        { "name": "정령석 가루", "qty": 5 },
+        { "name": "고급 잉크", "qty": 3 }
+      ]
+    },
+    "중급 심연의 영석": {
+      "category": "연금",
+      "output_qty": 1,
+      "ingredients": [
+        { "name": "하급 심연의 영석(각인)", "qty": 5 },
+        { "name": "정령석 가루", "qty": 5 },
+        { "name": "고급 잉크", "qty": 3 }
+      ]
+    },
+    "강화된 강고한 용족의 비늘": {
+      "category": "연금",
+      "output_qty": 1,
+      "ingredients": [
+        { "name": "강고한 용족의 비늘", "qty": 2 },
+        { "name": "최상급 용비늘 강화제", "qty": 1 }
+      ]
+    },
+    "광풍의 주문서": {
+      "category": "연금",
+      "output_qty": 1,
+      "ingredients": [
+        { "name": "사파이어 가루", "qty": 3 },
+        { "name": "정령석 가루", "qty": 2 },
+        { "name": "이그드라실 종이", "qty": 1 },
+        { "name": "최고급 잉크", "qty": 1 }
+      ]
+    },
+    "충격계 저항 주문서": {
+      "category": "연금",
+      "output_qty": 1,
+      "ingredients": [
+        { "name": "다이아몬드 가루", "qty": 3 },
+        { "name": "정령석 가루", "qty": 5 },
+        { "name": "이그드라실 종이", "qty": 1 },
+        { "name": "최고급 잉크", "qty": 1 }
+      ]
+    },
+
+    "멜라 주스": {
+      "category": "요리",
+      "output_qty": 1,
+      "ingredients": [
+        { "name": "멜라", "qty": 1 },
+        { "name": "설탕", "qty": 1 }
+      ]
+    },
+    "코리올루스 차": {
+      "category": "요리",
+      "output_qty": 1,
+      "ingredients": [
+        { "name": "코리올루스", "qty": 1 },
+        { "name": "설탕", "qty": 1 }
+      ]
+    },
+    "카레 고기 볶음": {
+      "category": "요리",
+      "output_qty": 1,
+      "ingredients": [
+        { "name": "싱싱한 생고기", "qty": 1 },
+        { "name": "소금", "qty": 2 },
+        { "name": "카레 가루", "qty": 1 }
+      ]
+    },
+    "후르츠 샐러드": {
+      "category": "요리",
+      "output_qty": 1,
+      "ingredients": [
+        { "name": "신선한 열매", "qty": 1 },
+        { "name": "베르테론 후추", "qty": 1 }
+      ]
+    },
+    "킬리 찜": {
+      "category": "요리",
+      "output_qty": 1,
+      "ingredients": [
+        { "name": "킬리", "qty": 1 },
+        { "name": "간장", "qty": 2 },
+        { "name": "소금", "qty": 2 }
+      ]
+    },
+    "쉐리 파스타": {
+      "category": "요리",
+      "output_qty": 1,
+      "ingredients": [
+        { "name": "쉐리", "qty": 1 },
+        { "name": "펜넬 생면", "qty": 1 },
+        { "name": "치즈", "qty": 1 }
+      ]
+    },
+    "쿠쿠르 고기 튀김": {
+      "category": "요리",
+      "output_qty": 1,
+      "ingredients": [
+        { "name": "싱싱한 생고기", "qty": 1 },
+        { "name": "쿠쿠르", "qty": 1 },
+        { "name": "엘름 오일", "qty": 1 }
+      ]
+    },
+    "킬리 구이": {
+      "category": "요리",
+      "output_qty": 1,
+      "ingredients": [
+        { "name": "킬리", "qty": 1 },
+        { "name": "신선한 열매", "qty": 1 },
+        { "name": "페슬롯 버터", "qty": 1 }
+      ]
+    },
+    "달인의 멜라 주스": {
+      "category": "요리",
+      "output_qty": 1,
+      "ingredients": [
+        { "name": "멜라", "qty": 5 },
+        { "name": "설탕", "qty": 3 }
+      ]
+    },
+    "달인의 코리올루스 차": {
+      "category": "요리",
+      "output_qty": 1,
+      "ingredients": [
+        { "name": "코리올루스", "qty": 5 },
+        { "name": "설탕", "qty": 3 }
+      ]
+    },
+    "달인의 카레 고기 볶음": {
+      "category": "요리",
+      "output_qty": 1,
+      "ingredients": [
+        { "name": "싱싱한 생고기", "qty": 5 },
+        { "name": "소금", "qty": 2 },
+        { "name": "카레 가루", "qty": 3 }
+      ]
+    },
+    "달인의 후르츠 샐러드": {
+      "category": "요리",
+      "output_qty": 1,
+      "ingredients": [
+        { "name": "신선한 열매", "qty": 5 },
+        { "name": "베르테론 후추", "qty": 2 }
+      ]
+    },
+    "달인의 킬리 찜": {
+      "category": "요리",
+      "output_qty": 1,
+      "ingredients": [
+        { "name": "킬리", "qty": 5 },
+        { "name": "간장", "qty": 5 },
+        { "name": "소금", "qty": 3 }
+      ]
+    },
+    "달인의 쉐리 파스타": {
+      "category": "요리",
+      "output_qty": 1,
+      "ingredients": [
+        { "name": "쉐리", "qty": 5 },
+        { "name": "펜넬 생면", "qty": 3 },
+        { "name": "치즈", "qty": 1 }
+      ]
+    },
+    "달인의 쿠쿠르 고기 튀김": {
+      "category": "요리",
+      "output_qty": 1,
+      "ingredients": [
+        { "name": "싱싱한 생고기", "qty": 3 },
+        { "name": "쿠쿠르", "qty": 3 },
+        { "name": "엘름 오일", "qty": 5 }
+      ]
+    },
+    "달인의 킬리 구이": {
+      "category": "요리",
+      "output_qty": 1,
+      "ingredients": [
+        { "name": "킬리", "qty": 3 },
+        { "name": "신선한 열매", "qty": 3 },
+        { "name": "페슬롯 버터", "qty": 5 }
+      ]
+    },
+    "백룡의 과일 주스": {
+      "category": "요리",
+      "output_qty": 1,
+      "ingredients": [
+        { "name": "용족의 달콤한 열매", "qty": 1 },
+        { "name": "멜라", "qty": 5 },
+        { "name": "설탕", "qty": 5 },
+        { "name": "오드(각인)", "qty": 1 }
+      ]
+    },
+    "백룡의 허브 차": {
+      "category": "요리",
+      "output_qty": 1,
+      "ingredients": [
+        { "name": "용족의 달콤한 열매", "qty": 1 },
+        { "name": "코리올루스", "qty": 3 },
+        { "name": "쿠쿠르", "qty": 2 },
+        { "name": "설탕", "qty": 5 },
+        { "name": "오드(각인)", "qty": 1 }
+      ]
+    },
+    "백룡의 찹스테이크": {
+      "category": "요리",
+      "output_qty": 1,
+      "ingredients": [
+        { "name": "용족의 부드러운 고기", "qty": 1 },
+        { "name": "멜라", "qty": 3 },
+        { "name": "코리올루스", "qty": 3 },
+        { "name": "베르테론 후추", "qty": 5 },
+        { "name": "오드(각인)", "qty": 1 }
+      ]
+    },
+    "백룡의 씨푸드 파스타": {
+      "category": "요리",
+      "output_qty": 1,
+      "ingredients": [
+        { "name": "용족의 부드러운 고기", "qty": 1 },
+        { "name": "킬리", "qty": 4 },
+        { "name": "쉐리", "qty": 2 },
+        { "name": "펜넬 생면", "qty": 5 },
+        { "name": "오드(각인)", "qty": 1 }
+      ]
+    },
+    "백룡의 비프 웰링턴": {
+      "category": "요리",
+      "output_qty": 1,
+      "ingredients": [
+        { "name": "용족의 부드러운 고기", "qty": 1 },
+        { "name": "쉐리", "qty": 3 },
+        { "name": "쿠쿠르", "qty": 3 },
+        { "name": "엘름 오일", "qty": 5 },
+        { "name": "오드(각인)", "qty": 1 }
+      ]
+    }
+  },
+
+  "npc_prices": {
+    "유리병": 400,
+    "촉매제": 400,
+    "하급 마석(각인)": 0,
+    "고급 잉크": 1200,
+    "하급 영석(각인)": 0,
+    "고급 유리병": 1200,
+    "하급 용비늘 강화제": 4650,
+    "중급 용비늘 강화제": 5600,
+    "질주의 주문서(각인)": 1000,
+    "용기의 주문서(각인)": 1000,
+    "가호의 주문서(각인)": 1000,
+    "상급 용비늘 강화제": 6550,
+    "충격 완화 주문서(각인)": 500,
+    "하급 심연의 마석(각인)": 0,
+    "하급 심연의 영석(각인)": 0,
+    "최상급 용비늘 강화제": 7450,
+    "최고급 잉크": 10000,
+    "생명의 물약(각인)": 250,
+    "치유 물약(각인)": 630,
+
+    "설탕": 220,
+    "소금": 220,
+    "카레 가루": 440,
+    "베르테론 후추": 880,
+    "간장": 440,
+    "펜넬 생면": 880,
+    "치즈": 440,
+    "엘름 오일": 880,
+    "페슬롯 버터": 880,
+    "오드(각인)": 0
+  }
+}
